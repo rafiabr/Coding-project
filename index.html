@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kalkulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator">
+    <header class="top-bar">
+      <button id="themeToggle">🌙</button>
+      <button id="historyToggle">🕑</button>
+    </header>
+
+    <div class="display">
+      <div class="prev" id="prev"></div>
+      <div class="curr" id="curr">0</div>
+    </div>
+
+    <div class="keys">
+      <button class="key fn" data-action="ac">AC</button>
+      <button class="key fn" data-action="del">DEL</button>
+      <button class="key fn" data-action="neg">±</button>
+      <button class="key op" data-op="%">%</button>
+
+      <button class="key" data-num="7">7</button>
+      <button class="key" data-num="8">8</button>
+      <button class="key" data-num="9">9</button>
+      <button class="key op" data-op="÷">÷</button>
+
+      <button class="key" data-num="4">4</button>
+      <button class="key" data-num="5">5</button>
+      <button class="key" data-num="6">6</button>
+      <button class="key op" data-op="×">×</button>
+
+      <button class="key" data-num="1">1</button>
+      <button class="key" data-num="2">2</button>
+      <button class="key" data-num="3">3</button>
+      <button class="key op" data-op="-">−</button>
+
+      <button class="key" data-num="0" style="grid-column: span 2">0</button>
+      <button class="key" data-dot=".">.</button>
+      <button class="key op" data-op="+">+</button>
+
+      <button class="key eq" data-action="equals" style="grid-column: 1 / -1">=</button>
+    </div>
+  </main>
+
+  <!-- Panel Riwayat -->
+  <aside id="historyPanel">
+    <h2>Riwayat</h2>
+    <ul id="historyList"></ul>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
